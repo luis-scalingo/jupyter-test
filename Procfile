@@ -1,1 +1,1 @@
-web: jupyter lab --config=/app/jupyter_server_config.py
+web: jupyter lab --config=/app/jupyter_notebook_config.py
